@@ -1,0 +1,9 @@
+[build]
+buildCommand = "npm run build"
+
+[deploy]
+startCommand = "npm start --prefix server"
+
+[variables]
+RAILWAY_BUILD_NODE_ENV = "development"
+RAILPACK_INSTALL_CMD = "npm ci && npm install --prefix server && npm install --prefix client --legacy-peer-deps"
